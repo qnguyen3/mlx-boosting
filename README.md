@@ -1,10 +1,10 @@
-# MLX-Boosting
-
-GPU-accelerated gradient boosting algorithms for Apple Silicon, built on [Apple MLX](https://github.com/ml-explore/mlx).
-
 [![PyPI version](https://badge.fury.io/py/mlx-boosting.svg)](https://badge.fury.io/py/mlx-boosting)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+# MLX-Boosting
+
+GPU-accelerated gradient boosting algorithms for Apple Silicon, built on [Apple MLX](https://github.com/ml-explore/mlx).
 
 ## Features
 
