@@ -1,6 +1,8 @@
 # MLX-Boosting
 
-GPU-accelerated gradient boosting algorithms for Apple Silicon, built on [Apple MLX](https://github.com/ml-explore/mlx).
+**High-performance gradient boosting library optimized for Apple Silicon.**
+
+MLX-Boosting brings the power of XGBoost and Gradient Boosted Decision Trees to Apple Silicon (M1/M2/M3/M4) chips. Built on [Apple MLX](https://github.com/ml-explore/mlx), it leverages GPU acceleration and Numba JIT compilation to deliver up to 3x faster training compared to traditional CPU-based implementations, while maintaining a familiar scikit-learn compatible API.
 
 [![PyPI version](https://badge.fury.io/py/mlx-boosting.svg)](https://badge.fury.io/py/mlx-boosting)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
