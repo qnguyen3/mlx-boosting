@@ -1,5 +1,7 @@
 # MLX-Boosting
 
+Created by Quan Nguyen
+
 GPU-accelerated gradient boosting algorithms for Apple Silicon, built on [Apple MLX](https://github.com/ml-explore/mlx).
 
 [![PyPI version](https://badge.fury.io/py/mlx-boosting.svg)](https://badge.fury.io/py/mlx-boosting)
